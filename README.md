@@ -1,5 +1,5 @@
 # StudyRats
-#### Video Demo: <URL HERE>
+#### Video Demo: https://youtu.be/o8fbF7J1sSg
 #### Live demo: https://devlnatan.github.io/studyrats/
 #### Description:
 
